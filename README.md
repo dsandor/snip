@@ -59,4 +59,4 @@ python3 scripts/release.py
 
 ## License
 
-MIT
+Snip is free and must stay free of charge. It may not be resold, and it may not be bundled with commercial software. Selling it requires prior written approval from David Sandor and compensation to him. See [LICENSE](LICENSE).

@@ -5,3 +5,5 @@ build/
 *.xcodeproj
 .DS_Store
 DerivedData/
+__pycache__/
+*.pyc
