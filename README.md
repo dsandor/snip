@@ -4,6 +4,28 @@ macOS menu bar screenshot tool. Free, no ads, no account.
 
 Snip sits in the menu bar. Drag to capture a region, or capture a scrolling region and stitch it into one long image. After a capture you can highlight, draw a box or circle, or add an arrow.
 
+## Features
+
+Snip lives in the menu bar. Capture a region, capture a scrolling region, toggle clipboard copy, open Settings, or quit.
+
+![Snip menu bar menu](screenshots/menu-bar.png)
+
+Settings holds the shortcuts, save folder, and clipboard options.
+
+![Snip Settings](screenshots/settings.png)
+
+Region capture dims the screen. Drag a box and release.
+
+![Region capture](screenshots/region-capture.png)
+
+The annotator opens with the clip. Highlight, box, circle, or arrow, then copy or save.
+
+![Annotate a screenshot](screenshots/annotate.png)
+
+Scrolling capture keeps a border around the selected region. Scroll the content, then click Done. Snip stitches the frames into one long image.
+
+![Scrolling capture](screenshots/scroll-capture.png)
+
 ## Install
 
 Download the latest notarized build from [Releases](https://github.com/dsandor/snip/releases).
